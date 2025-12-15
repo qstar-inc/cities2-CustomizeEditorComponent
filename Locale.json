@@ -1,0 +1,6 @@
+{
+  "Options.OPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.DisableEffectSource]": "Disable Effect Source from Trees",
+  "Options.OPTION_DESCRIPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.DisableEffectSource]": "Disables the Effect Source on all Tree prefabs to remove the Effect Gizmos.",
+  "Options.OPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.SetSubObjProbMax]": "Set Subobject Default Probability to 100%",
+  "Options.OPTION_DESCRIPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.SetSubObjProbMax]": "Change all prop (sub object) default spawn probability to 100%."
+}

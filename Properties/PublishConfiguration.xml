@@ -1,0 +1,28 @@
+﻿<Publish>
+  <ModId Value="128433" />
+  <DisplayName Value="Customize Editor Component" />
+  <ShortDescription Value="Enhance Editor features for easy content creation" />
+  <LongDescription># Customize Editor Component
+Enhance Editor features for easy content creation.
+
+Feature:
+- Disable gizmos from trees and bushes in the Editor.
+
+If you have any more feature suggestion to add, feel free to reach out.
+	</LongDescription>
+  <Thumbnail Value="Properties/Thumbnail.png" />
+  <Screenshot Value="" />
+  <Tag Value="Code Mod" />
+  <ForumLink Value="" />
+  <ModVersion Value="1.0.0" />
+  <GameVersion Value="1.5*" />
+  <Dependency Id="" />
+  <RequiredDLC Value="" />
+  <ChangeLog>
+- Initial release
+  </ChangeLog>
+  <ExternalLink Type="discord" Url="https://discord.gg/U2PSjUzUuF" />
+  <ExternalLink Type="buymeacoffee" Url="https://buymeacoffee.com/starq" />
+  <ChangeLog Value="" />
+  <AccessLevel Value="Public" />
+</Publish>
