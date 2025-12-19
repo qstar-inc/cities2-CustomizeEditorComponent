@@ -6,7 +6,6 @@ using CustomizeEditorComponent.System;
 using Game;
 using Game.Modding;
 using StarQ.Shared.Extensions;
-using Unity.Entities;
 
 namespace CustomizeEditorComponent
 {
@@ -38,7 +37,7 @@ namespace CustomizeEditorComponent
                 m_Setting,
                 new Setting(this)
             );
-            World.DefaultGameObjectInjectionWorld.GetOrCreateSystemManaged<TreeEffectDisabler>();
+            updateSystem.UpdateAt<TreeEffectDisabler>(SystemUpdatePhase.Modification1);
         }
 
         public void OnDispose()

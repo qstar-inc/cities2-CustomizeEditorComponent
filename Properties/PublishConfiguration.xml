@@ -2,27 +2,28 @@
   <ModId Value="128433" />
   <DisplayName Value="Customize Editor Component" />
   <ShortDescription Value="Enhance Editor features for easy content creation" />
-  <LongDescription># Customize Editor Component
+  <LongDescription>
+# Customize Editor Component
 Enhance Editor features for easy content creation.
 
 Feature:
-- Disable gizmos from trees and bushes in the Editor.
+- Disable gizmos from trees and plants in the Editor. This permanently deletes the gizmos from each tree after placed on the map in the Editor only. This does not disable the tree fires in any way, only changes the visuals on the placed trees. For now there is no way to revert the gizmos back.
 
 If you have any more feature suggestion to add, feel free to reach out.
-	</LongDescription>
+  </LongDescription>
   <Thumbnail Value="Properties/Thumbnail.png" />
   <Screenshot Value="" />
   <Tag Value="Code Mod" />
   <ForumLink Value="" />
-  <ModVersion Value="1.0.0" />
+  <ModVersion Value="1.0.1" />
   <GameVersion Value="1.5*" />
   <Dependency Id="" />
   <RequiredDLC Value="" />
   <ChangeLog>
-- Initial release
+- Changed to new job system to delete the subobjects to prevent incompatibilities.
   </ChangeLog>
+  <ExternalLink Type="github" Url="https://github.com/qstar-inc/cities2-CustomizeEditorComponent" />
   <ExternalLink Type="discord" Url="https://discord.gg/U2PSjUzUuF" />
   <ExternalLink Type="buymeacoffee" Url="https://buymeacoffee.com/starq" />
-  <ChangeLog Value="" />
   <AccessLevel Value="Public" />
 </Publish>

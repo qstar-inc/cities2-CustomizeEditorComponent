@@ -1,6 +1,6 @@
 {
-  "Options.OPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.DisableEffectSource]": "Disable Effect Source from Trees",
-  "Options.OPTION_DESCRIPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.DisableEffectSource]": "Disables the Effect Source on all Tree prefabs to remove the Effect Gizmos.",
+  "Options.OPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.DisableEffectSource]": "Disable Effect gizmos on Foliage",
+  "Options.OPTION_DESCRIPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.DisableEffectSource]": "Disables the Effect gizmos on all tree/plant prefabs. This permanently deletes the gizmos from each tree after placed on the map in the Editor only. This does not disable the tree fires in any way, only changes the visuals on the placed trees. For now there is no way to revert the gizmos back.",
   "Options.OPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.SetSubObjProbMax]": "Set Subobject Default Probability to 100%",
   "Options.OPTION_DESCRIPTION[CustomizeEditorComponent.CustomizeEditorComponent.Mod.Setting.SetSubObjProbMax]": "Change all prop (sub object) default spawn probability to 100%."
 }
