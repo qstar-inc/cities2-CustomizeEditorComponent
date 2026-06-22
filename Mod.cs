@@ -2,7 +2,6 @@
 using System.Reflection;
 using Colossal.IO.AssetDatabase;
 using Colossal.Logging;
-using CustomizeEditorComponent.System;
 using Game;
 using Game.Modding;
 using StarQ.Shared.Extensions;
@@ -37,22 +36,19 @@ namespace CustomizeEditorComponent
                 m_Setting,
                 new Setting(this)
             );
-            updateSystem.UpdateAt<TreeEffectDisabler>(SystemUpdatePhase.Modification1);
+            //updateSystem.UpdateAt<TreeEffectDisabler>(SystemUpdatePhase.Modification1);
         }
 
         public void OnDispose()
         {
-            log.Info(nameof(OnDispose));
-            if (m_Setting != null)
-            {
-                m_Setting.UnregisterInOptionsUI();
-                m_Setting = null;
-            }
+            LocaleHelper.Dispose();
+            m_Setting?.UnregisterInOptionsUI();
+            m_Setting = null;
         }
 
         public static Dictionary<string, string> GetReplacements()
         {
-            return new() { { "X", "Y" } };
+            return new() { };
         }
     }
 }

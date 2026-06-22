@@ -1,0 +1,1 @@
+- Disabling and unlisting mod as it's only feature has been integrated into the base game. If any future features are added, the mod will be re-enabled and re-listed.

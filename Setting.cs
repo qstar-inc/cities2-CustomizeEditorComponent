@@ -1,11 +1,7 @@
-﻿using System.Collections.Generic;
-using Colossal;
-using Colossal.IO.AssetDatabase;
+﻿using Colossal.IO.AssetDatabase;
 using Colossal.Json;
 using Game.Modding;
 using Game.Settings;
-using Game.UI;
-using Game.UI.Widgets;
 using StarQ.Shared.Extensions;
 
 namespace CustomizeEditorComponent
@@ -25,13 +21,17 @@ namespace CustomizeEditorComponent
 
         public const string LogTab = "LogTab";
 
-        [SettingsUISection(GeneralTab, GeneralGroup)]
-        public bool DisableEffectSource { get; set; } = true;
+        //[SettingsUISection(GeneralTab, GeneralGroup)]
+        //public bool DisableEffectSource { get; set; } = true;
 
         public override void SetDefaults()
         {
-            DisableEffectSource = true;
+            //DisableEffectSource = true;
         }
+
+        [SettingsUISection(AboutTab, InfoGroup)]
+        public string Status =>
+            $"Mod is disabled after game update 1.6.0f1 as it's feature has been added to the base game.";
 
         [SettingsUISection(AboutTab, InfoGroup)]
         public string NameText => Mod.Name;
